@@ -372,12 +372,13 @@ body {
 .logos-row {
   display: flex;
   align-items: center;
-  justify-content: space-around;
-  gap: 8px;
+  justify-content: space-between;
+  gap: 12px;
   flex-wrap: nowrap;
 }
 .logo-slot {
   position: relative;
+  flex: 1 1 0;
   display: flex;
   align-items: center;
   justify-content: center;
@@ -385,11 +386,10 @@ body {
   padding: 4px;
   border-radius: 4px;
   transition: background 0.15s;
-  min-width: 60px;
 }
 .logo-slot:hover { background: rgba(0,0,0,0.04); }
 .logo-slot:hover .logo-slot-overlay { opacity: 1; }
-.logo-slot-img { height: 24px; width: auto; max-width: 120px; opacity: 0.7; filter: grayscale(100%); display: block; object-fit: contain; }
+.logo-slot-img { height: 36px; width: auto; max-width: 130px; opacity: 0.75; filter: grayscale(100%); display: block; object-fit: contain; }
 .logo-slot-text {
   font-size: 11px;
   font-weight: 700;
@@ -702,10 +702,6 @@ input[type=file] { display: none; }
       </div>
       <div class="logo-slot" title="Click to upload logo">
         <span contenteditable="true" class="logo-slot-text" data-key="logo-5" style="display:none"></span><img class="logo-slot-img" src="data:image/svg+xml;base64,PHN2ZyBmaWxsPSIjNTU1NTU1IiByb2xlPSJpbWciIHZpZXdCb3g9IjAgMCAyNCAyNCIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj48dGl0bGU+QXRsYXNzaWFuPC90aXRsZT48cGF0aCBkPSJNNy4xMiAxMS4wODRhLjY4My42ODMgMCAwMC0xLjE2LjEyNkwuMDc1IDIyLjk3NGEuNzAzLjcwMyAwIDAwLjYzIDEuMDE4aDguMTlhLjY3OC42NzggMCAwMC42My0uMzljMS43NjctMy42NS42OTYtOS4yMDMtMi40MDYtMTIuNTJ6TTExLjQzNC4zODZhMTUuNTE1IDE1LjUxNSAwIDAwLS45MDYgMTUuMzE3bDMuOTUgNy45YS43MDMuNzAzIDAgMDAuNjI4LjM4OGg4LjE5YS43MDMuNzAzIDAgMDAuNjMtMS4wMTdMMTIuNjMuMzhhLjY2NC42NjQgMCAwMC0xLjE5Ni4wMDZ6Ii8+PC9zdmc+" alt="Atlassian">
-        
-      </div>
-      <div class="logo-slot" title="Click to upload logo">
-        <span contenteditable="true" class="logo-slot-text" data-key="logo-6"><br></span>
         
       </div>
     </div>
